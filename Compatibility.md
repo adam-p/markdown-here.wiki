@@ -8,7 +8,6 @@ If you find a new problem (or improvement!), or if you find a site that (almost)
   * [Inbox By Google](#inbox-by-google)
   * [Thunderbird](#thunderbird)
   * [Google Groups](#google-groups)
-  * [Evernote](#evernote)
   * [Blogger](#blogger)
   * [Google Sites](#google-sites)
   * [Outlook.com/Hotmail](#hotmail)
@@ -61,13 +60,6 @@ Comparable to Gmail. Except the MDH button doesn't enable while focus is in the 
 #### Google Groups
 
 *Markdown Here* works with Google Groups posts. You can use it in the GG rich compose box, or when you're posting via email. One caveat: Digest emails strip all styling. 
-
-
-<a name="evernote"/>
-
-#### Evernote
-
-[A user discovered](https://github.com/adam-p/markdown-here/issues/30#issuecomment-8119861) that Markdown Here works in the [Evernote](https://www.evernote.com) web interface. It works because Evernote uses a somewhat backlevel version of [TinyMCE](#tinymce).
 
 
 <a name="blogger"/>
